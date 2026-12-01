@@ -1,0 +1,70 @@
+{
+  "planYears": {
+    "2026": {
+      "contiguous48": {
+        "fpl100_single": 15650,
+        "perAdditional": 5500,
+        "cliff400_single": 62600,
+        "cliff400_couple": 84600,
+        "cliff400_family4": 128600
+      },
+      "alaska": {
+        "fpl100_single": 19550,
+        "perAdditional": 6880,
+        "cliff400_single": 78200,
+        "cliff400_couple": 105720,
+        "cliff400_family4": 160760
+      },
+      "hawaii": {
+        "fpl100_single": 17990,
+        "perAdditional": 6330,
+        "cliff400_single": 71960,
+        "cliff400_couple": 97280,
+        "cliff400_family4": 147920
+      }
+    },
+    "2027": {
+      "contiguous48": {
+        "fpl100_single": 15960,
+        "perAdditional": 5680,
+        "cliff400_single": 63840,
+        "cliff400_couple": 86560,
+        "cliff400_family4": 132000
+      },
+      "alaska": {
+        "fpl100_single": 19950,
+        "perAdditional": 7100,
+        "cliff400_single": 79800,
+        "cliff400_couple": 108200,
+        "cliff400_family4": 165000
+      },
+      "hawaii": {
+        "fpl100_single": 18360,
+        "perAdditional": 6530,
+        "cliff400_single": 73440,
+        "cliff400_couple": 99560,
+        "cliff400_family4": 151800
+      }
+    }
+  },
+  "irsPreTaxLimits": {
+    "2026": {
+      "hsaSelf": 4400,
+      "hsaFamily": 8750,
+      "hsaCatchUp55": 1000,
+      "iraBase": 7500,
+      "iraCatchUp50": 1100,
+      "k401Base": 24500,
+      "k401CatchUp50": 8000
+    },
+    "2027": {
+      "hsaSelf": 4500,
+      "hsaFamily": 9000,
+      "hsaCatchUp55": 1000,
+      "iraBase": 7500,
+      "iraCatchUp50": 1100,
+      "k401Base": 25500,
+      "k401CatchUp50": 8500
+    }
+  }
+}

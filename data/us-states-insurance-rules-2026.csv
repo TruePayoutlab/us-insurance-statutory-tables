@@ -1,0 +1,52 @@
+state,abbr,slug,dvFirstParty,dvStatuteYears,totalLossRule,totalLossThresholdPct,avgSalesTaxPct,marketplaceName,medicaidExpanded,maxWeeklyUI
+,AL,alabama,false,6,percentage,75,4,HealthCare.gov,false,275
+,AK,alaska,false,6,TLF,,1.8,HealthCare.gov,true,370
+,AZ,arizona,false,2,TLF,,8.4,HealthCare.gov,true,320
+,AR,arkansas,false,3,percentage,70,9.4,HealthCare.gov,true,451
+,CA,california,false,3,TLF,,8.85,Covered California,true,450
+,CO,colorado,false,3,percentage,100,7.8,Connect for Health Colorado,true,781
+,CT,connecticut,false,2,TLF,,6.35,Access Health CT,true,721
+,DE,delaware,false,2,TLF,,4.25,HealthCare.gov,true,450
+,FL,florida,false,4,percentage,80,7,HealthCare.gov,false,275
+,GA,georgia,true,4,TLF,,7,Georgia Access,false,365
+,HI,hawaii,false,2,TLF,,4.5,HealthCare.gov,true,796
+,ID,idaho,false,3,TLF,,6,Your Health Idaho,true,532
+,IL,illinois,false,5,TLF,,8.85,Get Covered Illinois,true,605
+,IN,indiana,false,2,percentage,70,7,HealthCare.gov,true,390
+,IA,iowa,false,5,percentage,70,5,HealthCare.gov,true,582
+,KS,kansas,false,2,percentage,75,8.65,HealthCare.gov,false,589
+,KY,kentucky,false,2,percentage,75,6,kynect,true,626
+,LA,louisiana,false,2,percentage,75,9.55,HealthCare.gov,true,275
+,ME,maine,false,6,TLF,,5.5,CoverME.gov,true,571
+,MD,maryland,false,3,percentage,75,6,Maryland Health Connection,true,430
+,MA,massachusetts,false,3,TLF,,6.25,Massachusetts Health Connector,true,1033
+,MI,michigan,false,3,percentage,75,6,HealthCare.gov,true,362
+,MN,minnesota,false,6,percentage,80,6.875,MNsure,true,890
+,MS,mississippi,false,3,TLF,,5,HealthCare.gov,false,235
+,MO,missouri,false,5,percentage,80,8.35,HealthCare.gov,true,320
+,MT,montana,false,2,TLF,,0,HealthCare.gov,true,653
+,NE,nebraska,false,4,percentage,75,6.95,HealthCare.gov,true,514
+,NV,nevada,false,3,percentage,65,8.25,Nevada Health Link,true,585
+,NH,new-hampshire,false,3,percentage,75,0,HealthCare.gov,true,427
+,NJ,new-jersey,false,6,TLF,,6.625,GetCoveredNJ,true,854
+,NM,new-mexico,false,4,TLF,,4,beWellnm,true,551
+,NY,new-york,false,3,percentage,75,8.5,NY State of Health,true,504
+,NC,north-carolina,false,3,percentage,75,3,HealthCare.gov,true,350
+,ND,north-dakota,false,6,percentage,75,5,HealthCare.gov,true,713
+,OH,ohio,false,2,TLF,,7.25,HealthCare.gov,true,583
+,OK,oklahoma,false,2,percentage,60,4.5,HealthCare.gov,true,539
+,OR,oregon,false,6,percentage,80,0.5,OregonHealthCare.gov,true,813
+,PA,pennsylvania,false,2,TLF,,6.35,Pennie,true,605
+,RI,rhode-island,false,10,TLF,,7,HealthSource RI,true,705
+,SC,south-carolina,false,3,percentage,75,5,HealthCare.gov,false,326
+,SD,south-dakota,false,6,TLF,,4,HealthCare.gov,true,514
+,TN,tennessee,false,3,percentage,75,9.55,HealthCare.gov,false,275
+,TX,texas,false,2,percentage,100,6.25,HealthCare.gov,false,577
+,UT,utah,false,3,TLF,,7.25,HealthCare.gov,true,726
+,VT,vermont,false,3,TLF,,6,Vermont Health Connect,true,705
+,VA,virginia,false,5,percentage,75,4.15,Virginia’s Insurance Marketplace,true,378
+,WA,washington,false,3,TLF,,9.4,Washington Healthplanfinder,true,1019
+,WV,west-virginia,false,2,percentage,75,6,HealthCare.gov,true,424
+,WI,wisconsin,false,6,percentage,70,5.5,HealthCare.gov,false,370
+,WY,wyoming,false,4,percentage,75,5.4,HealthCare.gov,false,595
+,DC,district-of-columbia,false,3,percentage,75,6,DC Health Link,true,444
